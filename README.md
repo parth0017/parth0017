@@ -33,6 +33,8 @@
 
 ### 📊 [Sales Data Analysis Dashboard](https://github.com/parth0017/Data-Analysis-Dashboard)
 
+<a href="https://github.com/parth0017/Data-Analysis-Dashboard"><img src="images/sales-dashboard.png" alt="Sales Data Analysis Dashboard: filters, KPIs and sales charts" width="800"></a>
+
 An interactive Streamlit app that turns a raw sales CSV into KPIs, trend charts and plain-English business insights.
 
 | | |
@@ -52,6 +54,8 @@ An interactive Streamlit app that turns a raw sales CSV into KPIs, trend charts 
 <br>
 
 ### 🍽️ [ServeSuite: Restaurant Management System](https://github.com/parth0017/restaurant-management-system)
+
+<a href="https://github.com/parth0017/restaurant-management-system"><img src="images/servesuite.jpg" alt="ServeSuite: taking an order for a table, with dish photos and the live order" width="800"></a>
 
 A complete restaurant system in PHP and MySQL. Waiters take orders, the kitchen sees them straight away, and the admin takes payment and prints the bill. It works on computers, tablets and phones.
 
