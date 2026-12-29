@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Parth Lathiya 👋</h1>
 
 <p align="center">
-  <b>Data Analyst · Python Developer</b><br>
-  I turn messy business data into dashboards and insights that people can act on.
+  <b>Data Analyst · Python &amp; PHP Developer</b><br>
+  I build dashboards that turn data into insights, and web apps that run real businesses.
 </p>
 
 <p align="center">
@@ -10,10 +10,13 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-<p align="center">📍 Surat, India &nbsp;·&nbsp; 💼 <b>Open to Data Analyst and Python Developer roles</b></p>
+<p align="center">📍 Surat, India &nbsp;·&nbsp; 💼 <b>Open to Data Analyst, Python and PHP Developer roles</b></p>
 
 ---
 
@@ -21,11 +24,12 @@
 
 - 📊 I build **end-to-end analytics projects**: loading and cleaning the data, working out the KPIs, making the charts, and writing up the insight in plain English
 - 🧹 I care about **data quality**. I check for missing values, duplicates and bad formats before I trust a number
+- 🌐 I also build **full-stack web apps** with PHP and MySQL, with logins, staff roles and live updates
 - 🎯 My goal is simple: help a manager answer *"what's working and what isn't?"* without writing any code
 
 ---
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### 📊 [Sales Data Analysis Dashboard](https://github.com/parth0017/Data-Analysis-Dashboard)
 
@@ -45,30 +49,50 @@ An interactive Streamlit app that turns a raw sales CSV into KPIs, trend charts 
 
 **Tech:** Python · Pandas · Plotly Express · Streamlit
 
+<br>
+
+### 🍽️ [ServeSuite: Restaurant Management System](https://github.com/parth0017/restaurant-management-system)
+
+A complete restaurant system in PHP and MySQL. Waiters take orders, the kitchen sees them straight away, and the admin takes payment and prints the bill. It works on computers, tablets and phones.
+
+| Role | What they can do |
+|---|---|
+| **🧑‍🍳 Waiter** | Pick a table, tap dishes to add them, see which dishes are ready to serve |
+| **👨‍🍳 Chef** | One live ticket per table, and mark each dish done when it's ready |
+| **🛡️ Admin** | Checkout, PDF bills, bill history, menu with photos, tables, staff approval, and a daily dashboard |
+
+**Highlights:**
+- ⚡ Live updates: the kitchen and waiter screens refresh on their own as orders change
+- 🧾 PDF bills generated automatically at checkout
+- 🔐 Hashed passwords, CSRF protection, admin approval for new staff, and password reset by a 6-digit email code
+- 📱 Responsive layout for desktop, tablet and phone
+
+**Tech:** PHP · MySQL · JavaScript · HTML/CSS · FPDF
+
 ---
 
 ## 🛠️ Skills
 
 | Area | What I use |
 |---|---|
-| **Programming** | Python |
+| **Programming** | Python, PHP, JavaScript, SQL |
 | **Data analysis** | Pandas, data cleaning, KPI and margin analysis |
 | **Visualization** | Plotly, interactive dashboards |
-| **Apps** | Streamlit |
+| **Web development** | Streamlit, PHP, MySQL, HTML/CSS |
 | **Workflow** | Git, GitHub |
 
 ---
 
 ## 📈 What I'm working on
 
-- 🔨 Building more real-world data analysis and dashboard projects
+- 🔨 Building more real-world data analysis, dashboard and web app projects
 - 📚 Going deeper into data analysis and visualization
 
 ---
 
 ## 📫 Let's connect
 
-I'm actively looking for **Data Analyst / Python Developer** opportunities. Feel free to reach out!
+I'm actively looking for **Data Analyst, Python and PHP Developer** opportunities. Feel free to reach out!
 
 <p align="center">
   <a href="https://www.linkedin.com/in/parth-lathiya-9667a2351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
